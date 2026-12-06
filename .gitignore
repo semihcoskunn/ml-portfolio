@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data & Models (büyük ham veri ve ağırlık dosyalarını repoya ekleme)
+*.csv
+*.parquet
+*.xlsx
+*.h5
+*.pt
+*.pth
+*.pkl
+*.joblib
+data/raw/*
+!data/raw/.gitkeep
+
+# Experiment tracking & IDE
+mlruns/
+wandb/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
