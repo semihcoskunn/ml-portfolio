@@ -5,17 +5,14 @@ import seaborn as sns
 
 def analyze_categorical(df, col, target="y"):
     """Kategorik bir sütun için yüzde tablosu basar ve countplot çizer."""
-    # 1. Pandas ile crosstab yüzde tablosunu oluştur ve target="yes" oranına göre sırala
-    # tablo = ...
-    # print(tablo)
+    tablo = (
+        pd.crosstab(df[col], df[target], normalize="index") * 100
+    ).sort_values(by="yes", ascending=False)
+    print(tablo.round(2))
 
-    # 2. Seaborn ile countplot çiz, başlık ekle ve plt.show() ile göster
-    # plt.figure(figsize=(8, 4))
-    # ...
-    tablo = (pd.crosstab(df[col],df[target], normalize="index") * 100).sort_values(by="yes", ascending=False)
-    print(tablo)
-
+    plt.figure(figsize=(8, 4))
     sns.countplot(data=df, x=col, hue=target)
-    plt.xticks(rotation=45)
+    plt.xticks(rotation=45, ha="right")
     plt.title(f"{col} Dağılımı")
+    plt.tight_layout()
     plt.show()

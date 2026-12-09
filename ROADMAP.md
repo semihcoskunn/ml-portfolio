@@ -1,19 +1,18 @@
-# Machine Learning Portfolyo & Gelişim Roadmap'i (Sıfırdan İleri Seviyeye)
+# Machine Learning Portfolyo & Gelişim Yol Haritam
 
-Bu roadmap, teorik bilgiyi sağlamlaştırırken her aşamada **GitHub'da sergilenebilir, gerçek dünya verileriyle üretilmiş projeler** geliştirmen için tasarlandı. Her fazın sonunda proje teslimi ve kod incelemesi (code review) ile ilerleyeceğiz.
+Bu yol haritası, teorik bilgiyi sağlamlaştırırken her aşamada **gerçek dünya verileriyle üretilmiş, uçtan uca çalışan ML projeleri** geliştirmek için oluşturuldu.
 
 ---
 
-## Öğretmen / Mentor Çalışma Sistemimiz
+## Çalışma Metodolojim
 
-1. **Proje Görevi (Brief):** Her hafta başında problemin tanımı, **gerçek veri seti**, zorunlu teknik kriterler ve teslim tarihi verilir.
-2. **Günlük İlerleme & GitHub Disiplini:** Her gün küçük, anlamlı commit'ler atılır ve [DAILY_LOG.md](DAILY_LOG.md) güncellenir.
-3. **Kod İncelemesi (Code Review):** Teslimde kod şu kriterlerle incelenir:
-   - Veri sızıntısı (data leakage) ve deney tasarımı
-   - Kod kalitesi, okunabilirlik ve modülerlik
-   - Metrik seçimi ve hata analizi (error analysis)
-   - README kalitesi, grafikler ve sunum
-4. **İyileştirme & Sonraki Seviye:** Geri bildirimler uygulanıp `main` dalına alındıktan sonra yeni projeye geçilir.
+1. **Problem & Gerçek Veri:** Her projede yapay veri yerine gerçek akademik ve endüstriyel veri setleriyle çalışıyorum.
+2. **Günlük İlerleme & Git Disiplini:** Her gün küçük, anlamlı commit'ler atarak gelişimimi [DAILY_LOG.md](DAILY_LOG.md) üzerinden takip ediyorum.
+3. **Kalite Standartları:** Her projeyi şu kriterlere göre tamamlıyorum:
+   - Veri sızıntısı (data leakage) önleme ve doğru deney tasarımı
+   - Modüler, okunabilir ve tekrar üretilebilir Python kodu
+   - Doğru metrik seçimi ve hata analizi (error analysis)
+   - Görseller ve çıkarımlarla desteklenmiş kapsamlı `README.md` dokümantasyonu
 
 ---
 
@@ -78,12 +77,12 @@ flowchart LR
 ---
 
 ### Faz 4: İleri Seviye Uzmanlık & Capstone (Hafta 16–20)
-**Hedef:** Portfolyonun amiral gemisi olacak, seni diğer adaylardan ayıran derin bir proje geliştirmek.
-Seçeceğin yöne göre biri (veya TÜBİTAK 2209 projenin açık kaynaklı uzantısı):
-- **Seçenek A — LLM & RAG / Agentic AI:** Kendi dokümanların üzerinde çalışan, değerlendirme (eval) metrikleri olan bir RAG sistemi.
+**Hedef:** Portfolyonun amiral gemisi olacak, uçtan uca araştırma ve mühendislik derinliği sunan bir proje geliştirmek.
+Odak seçenekleri:
+- **Seçenek A — LLM & RAG / Agentic AI:** Kendi dokümanları üzerinde çalışan, değerlendirme (eval) metrikleri olan bir RAG sistemi.
 - **Seçenek B — İleri Bilgisayarlı Görü:** Nesne tespiti / segmentasyon (YOLO, SAM vb.) + gerçek zamanlı çıkarım optimizasyonu.
 - **Seçenek C — Araştırma & Makale Replikasyonu:** Güncel bir ML makalesini sıfırdan kodlama, ablation study ve istatistiksel karşılaştırma.
-- **Proje 07 (Capstone):** Mimari diyagramı, benchmark tablosu, canlı demosu ve teknik blog yazısıyla eksiksiz amiral gemisi proje.
+- **Proje 07 (Capstone):** Mimari diyagramı, benchmark tablosu, canlı demosu ve teknik özetiyle eksiksiz amiral gemisi proje.
 
 ---
 
