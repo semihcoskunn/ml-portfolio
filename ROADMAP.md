@@ -1,18 +1,18 @@
 # Machine Learning Portfolyo & Gelişim Yol Haritam
 
-Bu yol haritası, teorik bilgiyi sağlamlaştırırken her aşamada **gerçek dünya verileriyle üretilmiş, uçtan uca çalışan ML projeleri** geliştirmek için oluşturuldu.
+Teorik bilgimi sağlamlaştırırken her aşamada **gerçek dünya verileriyle uçtan uca çalışan ML projeleri** geliştirmek için hazırladığım çalışma planım.
 
 ---
 
-## Çalışma Metodolojim
+## Çalışma Yaklaşımım
 
 1. **Problem & Gerçek Veri:** Her projede yapay veri yerine gerçek akademik ve endüstriyel veri setleriyle çalışıyorum.
-2. **Günlük İlerleme & Git Disiplini:** Her gün küçük, anlamlı commit'ler atarak gelişimimi [DAILY_LOG.md](DAILY_LOG.md) üzerinden takip ediyorum.
-3. **Kalite Standartları:** Her projeyi şu kriterlere göre tamamlıyorum:
-   - Veri sızıntısı (data leakage) önleme ve doğru deney tasarımı
+2. **Günlük İlerleme & Git Disiplini:** Her çalışma gününde küçük, anlamlı commit'ler atarak gelişimimi [DAILY_LOG.md](DAILY_LOG.md) üzerinden takip ediyorum.
+3. **Kalite Standartlarım:** Her projede şu noktalara dikkat ediyorum:
+   - Veri sızıntısını (data leakage) önleme ve doğru deney tasarımı
    - Modüler, okunabilir ve tekrar üretilebilir Python kodu
    - Doğru metrik seçimi ve hata analizi (error analysis)
-   - Görseller ve çıkarımlarla desteklenmiş kapsamlı `README.md` dokümantasyonu
+   - Görseller ve çıkarımlarla desteklenmiş anlaşılır `README.md` dokümantasyonu
 
 ---
 
@@ -90,7 +90,7 @@ Odak seçenekleri:
 
 | # | Faz | Proje | Durum | Teslim Tarihi |
 |---|---|---|---|---|
-| 01 | Faz 0 | Keşifsel Veri Analizi (EDA) & Hikayeleştirme | Devam Ediyor | 13 Aralık 2026 |
+| 01 | Faz 0 | Keşifsel Veri Analizi (EDA) & Hikayeleştirme | Tamamlandı | 11 Aralık 2026 |
 | 02 | Faz 1 | Uçtan Uca Tabular ML Pipeline + SHAP | Bekliyor | - |
 | 03 | Faz 1 | Unsupervised Segmentasyon | Bekliyor | - |
 | 04 | Faz 2 | PyTorch Görüntü Sınıflandırma + Grad-CAM | Bekliyor | - |

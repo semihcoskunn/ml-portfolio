@@ -29,3 +29,6 @@ wandb/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local agent rules
+GEMINI.md
