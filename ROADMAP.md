@@ -91,7 +91,7 @@ Odak seçenekleri:
 | # | Faz | Proje | Durum | Teslim Tarihi |
 |---|---|---|---|---|
 | 01 | Faz 0 | Keşifsel Veri Analizi (EDA) & Hikayeleştirme | Tamamlandı | 11 Aralık 2026 |
-| 02 | Faz 1 | Uçtan Uca Tabular ML Pipeline + SHAP | Bekliyor | - |
+| 02 | Faz 1 | Uçtan Uca Tabular ML Pipeline + SHAP | Devam Ediyor | 19 Aralık 2026 |
 | 03 | Faz 1 | Unsupervised Segmentasyon | Bekliyor | - |
 | 04 | Faz 2 | PyTorch Görüntü Sınıflandırma + Grad-CAM | Bekliyor | - |
 | 05 | Faz 2 | Transformer NLP Fine-Tuning | Bekliyor | - |

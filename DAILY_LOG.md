@@ -38,3 +38,16 @@ Bu dosyada her çalışma gününün sonunda yaptığım işleri, öğrendiğim 
   - `plt.savefig` çağrısının `plt.show()`'dan önce gelmesi gerektiğini ve dışarıdaki `.py` modülü değiştiğinde Jupyter'de kernel `Restart` atmak gerektiğini.
   - `(` (işlem/fonksiyon) ile `[` (seçim/indeksleme) arasındaki farkı ve `hue` ile renk kırılımının nasıl okunduğunu pekiştirdim.
 - **Sonraki adım:** Faz 1 — Proje 02 (`02-tabular-ml-pipeline`) kapsamında veri sızıntısız temel ML pipeline kurulumuna başlamak.
+
+### 2026-12-12 — Gün 4 (Proje 02 Başlangıç)
+- **Proje:** 02-tabular-ml-pipeline
+- **Bugün ne yaptım?**
+  - Proje 02 için sanal ortamı (`.venv`) kurup Jupyter kernel'ini bağladım.
+  - Veri sızıntısını önlemek için `duration` özniteliğini çıkardım ve `stratify=y` ile %80 eğitim / %20 test ayrımını yaptım.
+  - Sayısal (`SimpleImputer` + `StandardScaler`) ve kategorik (`SimpleImputer` + `OneHotEncoder`) öznitelikler için `ColumnTransformer` ve `Pipeline` kurdum.
+  - İlk baseline modelimi (`LogisticRegression`, `class_weight="balanced"`) eğitip değerlendirdim (`ROC-AUC: 0.759`, `PR-AUC: 0.420`, `Recall: 0.61`, `Precision: 0.27`).
+  - Test sonuçları için karışıklık matrisini (`ConfusionMatrixDisplay`) çizip `figures/baseline_confusion_matrix.png` olarak kaydettim.
+- **Bugün ne öğrendim?**
+  - `predict_proba` (olasılık) ile `predict` (kesin 0/1 karar) arasındaki farkı.
+  - Dengesiz verilerde `Accuracy`, `Precision`, `Recall`, `F1-Score`, `ROC-AUC` ve `PR-AUC` metriklerinin nasıl yorumlandığını ve karışıklık matrisinin nasıl okunduğunu.
+- **Sonraki adım:** `pdays = -1` ve `poutcome` için öznitelik mühendisliği yapıp `StratifiedKFold` ile ağaç tabanlı modelleri (Random Forest, XGBoost, LightGBM) denemek.

@@ -30,7 +30,7 @@ ml-portfolio/
 | # | Faz | Proje | Odak & Yöntemler | Durum |
 |---|---|---|---|---|
 | 01 | Faz 0 | [EDA & Veri Hikayeleştirme](projects/01-eda-data-storytelling/) | Pandas, Seaborn, İstatistik, Hipotez Testi | Tamamlandı |
-| 02 | Faz 1 | Tabular ML Pipeline + Optuna + SHAP | Scikit-learn, XGBoost/LightGBM, Cross-Validation | Bekliyor |
+| 02 | Faz 1 | [Tabular ML Pipeline + Optuna + SHAP](projects/02-tabular-ml-pipeline/) | Scikit-learn, XGBoost/LightGBM, Cross-Validation | Devam Ediyor |
 | 03 | Faz 1 | Unsupervised Segmentasyon | K-Means, DBSCAN, PCA / UMAP | Bekliyor |
 | 04 | Faz 2 | PyTorch Görüntü Sınıflandırma + Grad-CAM | CNN, Transfer Learning, Explainability | Bekliyor |
 | 05 | Faz 2 | Transformer NLP Fine-Tuning | Hugging Face, Tokenization, Error Analysis | Bekliyor |
