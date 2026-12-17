@@ -29,6 +29,6 @@ Proje 01'de keşifsel veri analizini (EDA) yaptığım **UCI Bank Marketing** ve
 
 - [x] **Veri Hazırlama & Sızıntı Önleme:** `duration` özniteliğinin çıkarılması, `stratify=y` ile train/test ayrımı.
 - [x] **Baseline Model:** `ColumnTransformer` + `Pipeline` içinde `LogisticRegression` (`class_weight="balanced"`) — `ROC-AUC: 0.759`, `PR-AUC: 0.420`.
-- [ ] **Öznitelik Mühendisliği:** `pdays = -1` ve `poutcome = NaN` için anlamlı öznitelikler üretme.
+- [x] **Öznitelik Mühendisliği:** `pdays = -1` ve `poutcome = NaN` için anlamlı öznitelikler üretme (`was_contacted_before`, `is_negative_balance`, `has_any_loan`, `total_contacts`) — `ROC-AUC: 0.759 → 0.771`.
 - [ ] **Model Karşılaştırması & Doğrulama:** `StratifiedKFold` ile Random Forest, XGBoost ve LightGBM kıyaslaması (`ROC-AUC`, `PR-AUC`, `F1`).
 - [ ] **Hiperparametre Optimizasyonu & Açıklanabilirlik:** `Optuna` ile en iyi modelin ayarı ve `SHAP` ile karar mekanizmasının yorumlanması.

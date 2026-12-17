@@ -51,3 +51,15 @@ Bu dosyada her çalışma gününün sonunda yaptığım işleri, öğrendiğim 
   - `predict_proba` (olasılık) ile `predict` (kesin 0/1 karar) arasındaki farkı.
   - Dengesiz verilerde `Accuracy`, `Precision`, `Recall`, `F1-Score`, `ROC-AUC` ve `PR-AUC` metriklerinin nasıl yorumlandığını ve karışıklık matrisinin nasıl okunduğunu.
 - **Sonraki adım:** `pdays = -1` ve `poutcome` için öznitelik mühendisliği yapıp `StratifiedKFold` ile ağaç tabanlı modelleri (Random Forest, XGBoost, LightGBM) denemek.
+
+### 2026-12-17 — Gün 5 (Proje 02 — Öznitelik Mühendisliği)
+- **Proje:** 02-tabular-ml-pipeline
+- **Bugün ne yaptım?**
+  - `LogisticRegression` modelinin ağırlıklarını (`coef_`) inceleyerek `poutcome_success` (+1.68) ve ay özniteliklerinin etkisini analiz ettim.
+  - `02_feature_engineering.ipynb` içinde `was_contacted_before`, `is_negative_balance`, `has_any_loan` ve `total_contacts` özniteliklerini ürettim; `pdays = -1` değerlerini `0` ile temizledim.
+  - `total_contacts >= 5` hipotezini `crosstab` ile test ettim (%12.64).
+  - Yeni özniteliklerle `LogisticRegression` modelini tekrar eğitip kıyasladım (`ROC-AUC: 0.7589 → 0.7712`, `PR-AUC: 0.4199 → 0.4099`).
+- **Bugün ne öğrendim?**
+  - `.fit()` sırasında `ColumnTransformer`'ın yalnızca eğitim verisinden istatistik öğrenip sakladığını ve `LogisticRegression`'ın gradyan inişi ile ağırlıkları (`w1, w2...`) nasıl güncellediğini.
+  - Doğrusal modellerde ikili eşik öznitelikleri (`is_negative_balance`, `was_contacted_before`) üretmenin sıralama gücünü (`ROC-AUC`) artırabildiğini.
+- **Sonraki adım:** Aynı veriyi doğrusal olmayan ağaç tabanlı modellerle (`RandomForest`, `XGBoost`, `LightGBM`) eğitip karşılaştırmak.
